@@ -10,9 +10,6 @@
     &nbsp;
     &nbsp;
     <a href="https://developers.google.com/community/experts" target="_blank"><img height="28" src="./assets/Go GDE.svg" alt="Go GDE"></a>
-    &nbsp;
-    &nbsp;
-    <a href="https://gdg.community.dev/gdg-golang-korea" target="_blank"><img height="28" src="./assets/GDG Golang Korea.svg" alt="GDG Golang Korea"></a>
 </p>
 
 ## Social media
