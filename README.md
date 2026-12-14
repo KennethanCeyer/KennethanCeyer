@@ -71,3 +71,9 @@
     &nbsp;
     <img height="28" src="./assets/Xilinx.svg" alt="Xilinx">
 </p>
+
+## Sponsor
+
+<p align="center">
+    <a href="https://github.com/sponsors/KennethanCeyer" target="_blank"><img height="28" src="./assets/GitHub Sponsors.svg" alt="GitHub Sponsors"></a>
+</p>
