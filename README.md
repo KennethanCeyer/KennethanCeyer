@@ -30,7 +30,7 @@
     <a href="https://g.dev/sungmin_han" target="_blank"><img height="28" src="./assets/Google.svg" alt="Google Developer Profile"></a>
 </p>
 
-## Lovely things
+## Focus
 
 <p align="center">
     <img height="28" src="./assets/AI.svg" alt="AI">
