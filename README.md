@@ -36,6 +36,9 @@
     <img height="28" src="./assets/AI.svg" alt="AI">
     &nbsp;
     &nbsp;
+    <a href="https://uplang.dev" target="_blank"><img height="28" src="./assets/up.svg" alt="up"></a>
+    &nbsp;
+    &nbsp;
     <img height="28" src="./assets/DSP.svg" alt="DSP">
     &nbsp;
     &nbsp;
